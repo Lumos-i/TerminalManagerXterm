@@ -1,0 +1,45 @@
+{
+  "name": "terminal-manager-xterm",
+  "version": "0.1.0",
+  "description": "Windows 多面板交互式终端（ConPTY + xterm.js）",
+  "author": "",
+  "license": "UNLICENSED",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:nsis": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "node-pty": "^1.0.0",
+    "pidtree": "^0.6.0",
+    "pidusage": "^3.0.2",
+    "xterm": "^5.0.0",
+    "xterm-addon-fit": "^0.8.0"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "local.commanddeck",
+    "productName": "CommandDeck",
+    "files": [
+      "src/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "**/*.node"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ]
+    }
+  }
+}

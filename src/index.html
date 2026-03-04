@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CommandDeck</title>
+    <link rel="stylesheet" href="../node_modules/xterm/css/xterm.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="brand">
+        <span class="brand-title">CommandDeck</span>
+        <span class="brand-sub">指令甲板 · Multi‑Pane Terminal</span>
+      </div>
+
+      <div class="toolbar-actions">
+        <button id="btn-new" class="btn btn-primary" title="新建面板 (Ctrl+Shift+T)">+ 新建</button>
+        <button id="btn-close" class="btn" title="关闭当前面板 (Ctrl+W)">关闭</button>
+      </div>
+
+      <div class="toolbar-stats">
+        <div class="stat">
+          <span class="stat-label">CPU</span>
+          <span id="sys-cpu" class="stat-value">--</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">MEM</span>
+          <span id="sys-mem" class="stat-value">--</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div id="pane-grid" class="pane-grid"></div>
+    </main>
+
+    <footer class="statusbar">
+      <div id="status-left" class="status-left">就绪</div>
+      <div id="status-right" class="status-right"></div>
+    </footer>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
