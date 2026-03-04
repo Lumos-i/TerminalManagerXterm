@@ -20,6 +20,7 @@ CommandDeck（指令甲板）是一个**真正的多面板（分区块）交互�
 
 命令完成提醒：
 - 当你在某个面板里按回车执行命令后，CommandDeck 会根据进程树/CPU 采样判断“命令已结束”，并在状态栏提示（耗时较长的命令会触发系统通知）
+![img_v3_02vf_027c9176-0887-4b6c-a282-85004152848g](https://github.com/user-attachments/assets/aa227f57-dfa3-4db8-8b2f-4f07d1b0ef4a)
 
 ## 环境要求（Windows）
 
